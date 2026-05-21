@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>TechCore | Notícias e Hardware</title>
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+    <div class="container">
+
+      <a class="navbar-brand fw-bold text-info" href="#">
+        TechCore
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menu"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+
+        <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item">
+            <a class="nav-link" href="#inicio">Início</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#noticias">Notícias</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#destaques">Destaques</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#contato">Contato</a>
+          </li>
+
+        </ul>
+
+      </div>
+    </div>
+  </nav>
+
+  <section id="inicio" class="hero d-flex align-items-center">
+
+    <div class="container text-center">
+
+      <h1 class="display-3 fw-bold mb-3">
+        O futuro da tecnologia começa aqui
+      </h1>
+
+      <p class="lead mb-4">
+        Notícias, reviews e análises completas sobre hardware,
+        inteligência artificial e universo gamer.
+      </p>
+
+      <a href="#noticias" class="btn btn-info btn-lg me-2">
+        Ver Notícias
+      </a>
+
+      <button
+        class="btn btn-outline-light btn-lg"
+        data-bs-toggle="modal"
+        data-bs-target="#modalTech"
+      >
+        Saber Mais
+      </button>
+
+    </div>
+  </section>
+
+  <section id="noticias" class="py-5 bg-dark text-light">
+
+    <div class="container">
+
+      <h2 class="text-center mb-5 text-info fw-bold">
+        Últimas Notícias
+      </h2>
+
+      <div class="row g-4">
+
+        <div class="col-12 col-md-6 col-lg-4">
+
+          <div class="card h-100 bg-black text-light border-0 shadow">
+
+            <img
+              src="./img/Captura de tela 2026-05-21 133005.png"
+              class="card-img-top"
+              alt="Placa de vídeo"
+            />
+
+            <div class="card-body d-flex flex-column">
+
+              <h5 class="card-title">
+                Nova RTX 6090 é anunciada
+              </h5>
+
+              <p class="card-text">
+                A nova geração de GPUs promete desempenho extremo
+                para games e inteligência artificial.
+              </p>
+
+              <a href="#" class="btn btn-info mt-auto">
+                Ler Mais
+              </a>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+
+          <div class="card h-100 bg-black text-light border-0 shadow">
+
+            <img
+              src="./img/processador.png"
+              class="card-img-top"
+              alt="Processador"
+            />
+
+            <div class="card-body d-flex flex-column">
+
+              <h5 class="card-title">
+                Melhores processadores gamer
+              </h5>
+
+              <p class="card-text">
+                Confira os CPUs mais recomendados para rodar jogos
+                competitivos em alto desempenho.
+              </p>
+
+              <a href="#" class="btn btn-info mt-auto">
+                Ler Mais
+              </a>
+
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+
+          <div class="card h-100 bg-black text-light border-0 shadow">
+
+            <img
+              src="./img/stupgamer.png"
+              class="card-img-top"
+              alt="Setup gamer"
+            />
+
+            <div class="card-body d-flex flex-column">
+
+              <h5 class="card-title">
+                Setup gamer custo-benefício
+              </h5>
+
+              <p class="card-text">
+                Veja como montar um setup moderno gastando pouco
+                sem perder desempenho.
+              </p>
+
+              <a href="#" class="btn btn-info mt-auto">
+                Ler Mais
+              </a>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="destaques" class="py-5">
+
+    <div class="container">
+
+      <h2 class="text-center mb-5 text-info fw-bold">
+        Destaques da Semana
+      </h2>
+
+      <div
+        id="carouselTech"
+        class="carousel slide"
+        data-bs-ride="carousel"
+      >
+
+        <div class="carousel-inner rounded shadow">
+
+          <div class="carousel-item active">
+
+            <img
+              src="./img/ia.png"
+              class="d-block w-100"
+              alt="IA"
+            />
+
+          </div>
+
+          <div class="carousel-item">
+
+            <img
+              src="./img/Hardware.png"
+              class="d-block w-100"
+              alt="Hardware"
+            />
+
+          </div>
+
+          <div class="carousel-item">
+
+            <img
+              src="./img/programação.png"
+              class="d-block w-100"
+              alt="Programação"
+            />
+
+          </div>
+
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselTech"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselTech"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="py-5 bg-dark text-light">
+
+    <div class="container">
+
+      <h2 class="text-center mb-5 text-info fw-bold">
+        Entre em Contato
+      </h2>
+
+      <div class="row justify-content-center">
+
+        <div class="col-lg-8">
+
+          <form>
+
+            <div class="mb-3">
+
+              <label class="form-label">
+                Nome
+              </label>
+
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Digite seu nome"
+                required
+              />
+
+            </div>
+
+            <div class="mb-3">
+
+              <label class="form-label">
+                Email
+              </label>
+
+              <input
+                type="email"
+                class="form-control"
+                placeholder="Digite seu email"
+                required
+              />
+
+            </div>
+
+            <div class="mb-3">
+
+              <label class="form-label">
+                Assunto
+              </label>
+
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Assunto"
+              />
+
+            </div>
+
+            <div class="mb-3">
+
+              <label class="form-label">
+                Mensagem
+              </label>
+
+              <textarea
+                class="form-control"
+                rows="5"
+                placeholder="Digite sua mensagem"
+              ></textarea>
+
+            </div>
+
+            <button class="btn btn-info w-100">
+              Enviar Mensagem
+            </button>
+
+          </form>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-black text-light py-4">
+
+    <div class="container text-center">
+
+      <p class="mb-2">
+        © 2026 TechCore - Todos os direitos reservados
+      </p>
+
+      <div class="social-icons">
+
+        <a href="#">
+          <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="#">
+          <i class="fab fa-youtube"></i>
+        </a>
+
+        <a href="#">
+          <i class="fab fa-github"></i>
+        </a>
+
+      </div>
+
+    </div>
+  </footer>
+
+  <div
+    class="modal fade"
+    id="modalTech"
+    tabindex="-1"
+  >
+
+    <div class="modal-dialog modal-dialog-centered">
+
+      <div class="modal-content bg-dark text-light">
+
+        <div class="modal-header border-secondary">
+
+          <h5 class="modal-title text-info">
+            Sobre o TechCore
+          </h5>
+
+          <button
+            type="button"
+            class="btn-close btn-close-white"
+            data-bs-dismiss="modal"
+          ></button>
+
+        </div>
+
+        <div class="modal-body">
+
+          <p>
+            O TechCore é um portal focado em notícias,
+            reviews e novidades sobre hardware,
+            inteligência artificial e tecnologia gamer.
+          </p>
+
+        </div>
+
+        <div class="modal-footer border-secondary">
+
+          <button
+            type="button"
+            class="btn btn-info"
+            data-bs-dismiss="modal"
+          >
+            Fechar
+          </button>
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+  <script src="./js/index.js"></script>
+
+</body>
+</html>

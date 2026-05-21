@@ -1,0 +1,1 @@
+console.log("TechCore carregado com sucesso!");
